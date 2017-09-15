@@ -1,4 +1,4 @@
-### 1. Download and set up ant
+# 1. Download and set up ant
 * Windows:
 
     https://www.mkyong.com/ant/how-to-install-apache-ant-on-windows/
