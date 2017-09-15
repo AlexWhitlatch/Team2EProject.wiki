@@ -15,15 +15,15 @@
 
     http://dita-ot.sourceforge.net/doc/ot-userguide13/xhtml/installing/linux_installingant.html
 
-#### 2. navigate to the Team2EProject directory
+#### 2. Navigate to the Team2EProject directory
 
-#### 3. run `ant compile`
+#### 3. Run `ant compile`
 (That should end with build successful)
 
-#### 4. run `ant jar` 
+#### 4. Run `ant jar` 
 (That should end with build successful)
 
-#### 5. run `ant run`
+#### 5. Run `ant run`
 (That one should run through Stephen's code using the "Magic.java" Driver class he created.)
  
 #### 6. Now you've successfully run the project
