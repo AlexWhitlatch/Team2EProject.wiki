@@ -1,17 +1,17 @@
 1. Download and set up ant
 * Windows:
 
-https://www.mkyong.com/ant/how-to-install-apache-ant-on-windows/
+    https://www.mkyong.com/ant/how-to-install-apache-ant-on-windows/
 * Mac:
 
-If you don't have Homebrew run this:
+    If you don't have Homebrew run this:
 
      `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
 Now Run:
 `brew install ant`
 * Linux 
 
-http://dita-ot.sourceforge.net/doc/ot-userguide13/xhtml/installing/linux_installingant.html
+    http://dita-ot.sourceforge.net/doc/ot-userguide13/xhtml/installing/linux_installingant.html
 
 2. navigate to the Team2EProject directory
 
