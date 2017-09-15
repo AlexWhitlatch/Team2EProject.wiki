@@ -7,8 +7,10 @@
     If you don't have Homebrew run this:
 
      `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
-Now Run:
-`brew install ant`
+
+    Now Run:
+
+    `brew install ant`
 * Linux 
 
     http://dita-ot.sourceforge.net/doc/ot-userguide13/xhtml/installing/linux_installingant.html
